@@ -1,0 +1,34 @@
+class animal {
+    constructor(nome, som) {
+        this.nome = nome;
+        this.som = som;
+    }
+
+    emitirSom() {
+        console.log(`${this.nome} faz ${this.som}`);
+    }
+}
+
+class cachorro extends Animal {
+    constructor(nome, raca) {
+        super(nome, "Salsicha feio");
+        this.raca = raca;
+    }
+
+    emitirSom() {
+        console.log(`${this.nome} (${this.cor}) está miando.`);
+    }
+}
+
+const animal = new Animal(
+    "peixe",
+    "blup-blup"
+);
+
+const cachorro = new cachorro(
+    "Bibi",
+    "Vira-Lata"
+);
+
+animal.emitirSom();
+gato.emitirSom();
